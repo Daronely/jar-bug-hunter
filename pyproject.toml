@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jar-bug-hunter"
+version = "1.0.0"
+description = "An agent skill + toolkit that turns any coding agent into an autonomous open-source bug hunter."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amirali Ghoddousi", email = "daronely.dev@gmail.com" }]
+keywords = ["open-source", "pull-request", "bug-hunter", "agent", "skill", "github"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License"]
+
+[project.urls]
+Homepage = "https://github.com/Daronely/jar-bug-hunter"
+
+[project.scripts]
+jarhunt = "jarhunt.__main__:main"
+
+[tool.setuptools]
+packages = ["jarhunt"]
