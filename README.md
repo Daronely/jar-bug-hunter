@@ -7,6 +7,7 @@
 An agent skill + a zero-dependency toolkit that turns any coding agent into a
 disciplined open-source bug hunter.
 
+[![Website](https://img.shields.io/badge/website-hunter.jx3.ir-4ade80.svg)](https://hunter.jx3.ir/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0b0b0f.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-0b0b0f.svg)](jarhunt/__main__.py)
 
@@ -50,7 +51,8 @@ python3 -m jarhunt rank     --in candidates.json --prefilter 30 --top 5 --out sh
 python3 -m jarhunt report   --in shortlist.json --top 10 --out REPORT.md
 ```
 
-No dependencies. Python 3.9+, standard library only.
+No dependencies. Python 3.9+, standard library only. The full write-up lives at
+[hunter.jx3.ir](https://hunter.jx3.ir/).
 
 Then hand the repository (or just `AGENTS.md` + `SKILL.md`) to your agent and
 let it work through phases 3 to 8.
